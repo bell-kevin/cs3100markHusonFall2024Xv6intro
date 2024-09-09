@@ -1,0 +1,8 @@
+Kevin Bell
+9 September 2024
+
+1. kernel/syscall.h - Defines system call numbers for both getpid and open.
+2. kernel/syscall.c - Contains extern declarations and entries for system calls.
+3. user/usys.pl - Provides user-level interface for system calls.
+4. user/user.h - Declares user-level functions for system calls.
+
